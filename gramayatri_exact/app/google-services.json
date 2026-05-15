@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "918728639155",
+    "project_id": "gramayatri-607a1",
+    "storage_bucket": "gramayatri-607a1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:918728639155:android:3e9d0b9b41e2b9bc91e6c6",
+        "android_client_info": {
+          "package_name": "com.gramayatri.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtgsP4rG9SuGTMymq5YfE0fVJwjOKkM2c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
